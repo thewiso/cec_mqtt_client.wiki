@@ -12,6 +12,6 @@ Path | Description | Command | Possible Values
 <Logical address of device>/powerStatus | Power status | false | See below
 <Logical address of device>/COMMANDS | folder topic for commands | false |  
 <Logical address of device>/COMMANDS/powerStatus | Sets the device's power status | true | STANDBY, ON
-
+|===
 === /general/
 
