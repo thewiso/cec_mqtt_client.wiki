@@ -5,9 +5,9 @@ For each found device the following structure is generated in /devices/
 |===
 | Path | Description | User command | Possible Values
 
-| <Logical address of device>/ | CEC logical address | false | http://wiki.kwikwai.com/index.php?title=The_HDMI-CEC_bus[Link]
+| <Logical address of device>/ | CEC logical address | false | See below
 | <Logical address of device>/isActive | Indicates if the device is active on the CEC hub | false | true, false
-| <Logical address of device>/logicalAddress | CEC logical address | false | http://wiki.kwikwai.com/index.php?title=The_HDMI-CEC_bus[Link]
+| <Logical address of device>/logicalAddress | CEC logical address | false | See below
 | <Logical address of device>/name | OSD name of device | false | any
 | <Logical address of device>/powerStatus | Power status | false | See below
 | <Logical address of device>/COMMANDS/ | | false | none
@@ -18,12 +18,28 @@ For each found device the following structure is generated in /devices/
 |===
 | Path | Description | User command | Possible Values
 
-| activeSourceLogicalAddress/ | CEC logical address of currently active source | false | http://wiki.kwikwai.com/index.php?title=The_HDMI-CEC_bus[Link]
+| activeSourceLogicalAddress/ | CEC logical address of currently active source | false | See below
 | COMMANDS/ | | false |  none
-| COMMANDS/activeSourceLogicalAddress| Sets the currently active source address | true | http://wiki.kwikwai.com/index.php?title=The_HDMI-CEC_bus[Link]
+| COMMANDS/activeSourceLogicalAddress| Sets the currently active source address | true | See below
 |===
 
 
-==== Power status values:
-
-
+==== CEC logical address values:
+* UNKNOWN         
+* TV              
+* RECORDINGDEVICE1
+* RECORDINGDEVICE2
+* TUNER1          
+* PLAYBACKDEVICE1 
+* AUDIOSYSTEM     
+* TUNER2          
+* TUNER3          
+* PLAYBACKDEVICE2 
+* RECORDINGDEVICE3
+* TUNER4          
+* PLAYBACKDEVICE3 
+* RESERVED1       
+* RESERVED2       
+* FREEUSE         
+* UNREGISTERED    
+* BROADCAST       
