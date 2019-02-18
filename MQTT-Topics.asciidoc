@@ -1,5 +1,6 @@
 This client connects to the given MQTT broker and provides the interface described below.
 The most topics do only provide read only information about the connected CEC hub.
+
 The topics nested in topics named "COMMANDS" however can be used to control the devices. The client subscribes to these topics and is notified about the changes the user makes.
 
 == Interface
