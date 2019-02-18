@@ -9,6 +9,8 @@ _For each found device the following structure is generated:_
 *** logicalAddress
 *** name
 *** powerStatus
+*** COMMANDS
+**** powerStatus
 
 === /general/
 
