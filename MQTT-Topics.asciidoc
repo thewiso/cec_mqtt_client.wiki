@@ -10,7 +10,7 @@ For each found device the following structure is generated in /devices/
 | <Logical address of device>/logicalAddress | CEC logical address | false | See below
 | <Logical address of device>/name | OSD name of device | false | any
 | <Logical address of device>/powerStatus | Power status | false | See below
-| <Logical address of device>/COMMANDS/ | | false |  
+| <Logical address of device>/COMMANDS/ | | false | none
 | <Logical address of device>/COMMANDS/powerStatus | Sets the device's power status | true | STANDBY, ON
 |===
 
@@ -19,7 +19,7 @@ For each found device the following structure is generated in /devices/
 | Path | Description | User command | Possible Values
 
 | activeSourceLogicalAddress/ | CEC logical address of currently active source | false | See CEC Docs
-| COMMANDS/ | | false |  
+| COMMANDS/ | | false |  none
 | COMMANDS/activeSourceLogicalAddress| Sets the currently active source address | true | See below
 |===
 
