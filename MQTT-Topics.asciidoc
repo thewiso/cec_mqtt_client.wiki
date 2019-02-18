@@ -13,7 +13,7 @@ For each found device the following structure is generated:
 | | | logicalAddress | Logical address |
 | | | name | OSD name |
 | | | powerStatus | Power status | 
-
+|===
            
 === /general/
 
