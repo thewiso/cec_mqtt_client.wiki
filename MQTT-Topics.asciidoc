@@ -5,7 +5,7 @@ The topics nested in topics named *COMMANDS* however can be used to *control* th
 
 The possible values of *CEC logical address* and *power status* are listed bellow the interface description.
 
-Unfortunately, there is no _reliable_ solution to switch the currently active with CEC (visit this https://github.com/Pulse-Eight/libcec/issues/202#issuecomment-315016802[link] for more details), so I skiped the implementation of the feature in this project.
+Unfortunately, there is no _reliable_ solution to switch the currently active with CEC (visit this https://github.com/Pulse-Eight/libcec/issues/202#issuecomment-315016802[link] for more details), so I skipped the implementation of the feature in this project.
 
 == Interface
 === /devices/
