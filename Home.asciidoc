@@ -1,0 +1,13 @@
+== CEC MQTT Client
+
+A client for monitoring and controlling cec (hdmi) devices via mqtt.
+
+This software contains a mqtt client which subscribes and publishes to a given mqtt broker. It can be used for home automation.
+
+It is developed, tested and maintained on Raspberry Pi
+
+It is using the libraries:
+
+* https://github.com/Pulse-Eight/libcec[libCEC]
+* https://github.com/gabime/spdlog[spdlog]
+* https://github.com/eclipse/paho.mqtt.cpp[Eclipse Paho MQTT C++]
