@@ -3,14 +3,14 @@ At the given MQTT broker, this client provides the following interface:
 === /devices/
 For each found device the following structure is generated in /devices/
 |===
-| Path | Description | Command | Possible Values
+| Path | Description | User command | Possible Values
 
 | <Logical address of device>/ | CEC logical address | false | See CEC Docs
 | <Logical address of device>/isActive | Indicates if the device is active on the CEC hub | false | true, false
 | <Logical address of device>/logicalAddress | CEC logical address | false | See CEC Docs
 | <Logical address of device>/name | OSD name of device | false | any
 | <Logical address of device>/powerStatus | Power status | false | See below
-| <Logical address of device>/COMMANDS | folder topic for commands | false |  
+| <Logical address of device>/COMMANDS | | false |  
 | <Logical address of device>/COMMANDS/powerStatus | Sets the device's power status | true | STANDBY, ON
 |===
 === /general/
